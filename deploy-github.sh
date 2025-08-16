@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # 🚀 Quick Deploy to GitHub - devavijha/Fetch-Data
-echo "🚀 Setting up GitHub deployment for Shopify Insights Fetcher..."
+echo "🚀 Setting up GitHub deployment for Fetch Data API..."
 
 # Navigate to project root
 cd "$(dirname "$0")"
@@ -18,7 +18,7 @@ git add .
 
 # Commit with descriptive message
 echo "💾 Committing changes..."
-git commit -m "🎉 Shopify Insights Fetcher - Complete Full-Stack Application
+git commit -m "🎉 Fetch Data API - Complete Full-Stack Application
 
 ✅ Features:
 - FastAPI backend with async processing
@@ -65,7 +65,7 @@ if git push -u origin main; then
     echo "2. Render: https://render.com → New Web Service"
     echo "3. Replit: https://replit.com → Import from GitHub"
     echo ""
-    echo "Your Shopify Insights Fetcher is ready to go live! 🌟"
+    echo "Your Fetch Data API is ready to go live! 🌟"
 else
     echo "❌ Push failed. You might need to:"
     echo "1. Check GitHub credentials"

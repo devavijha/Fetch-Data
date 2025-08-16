@@ -53,10 +53,10 @@ function App() {
     <div className="App">
       <Toaster position="top-right" />
       
-      <header className="App-header">
-        <h1>🛍️ Shopify Store Insights Fetcher</h1>
-        <p>Extract comprehensive insights from Shopify stores without using official APIs</p>
-      </header>
+            <div className="header">
+        <h1>🛍️ Fetch Data API</h1>
+        <p>Extract comprehensive data from e-commerce websites</p>
+      </div>
 
       <main className="main-content">
         <div className="form-container">

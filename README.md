@@ -1,6 +1,6 @@
-# 🛍️ Shopify Insights Fetcher
+# 🛍️ Fetch Data - Enhanced Web Scraping API
 
-> **Complete Full-Stack Application** for extracting comprehensive insights from Shopify stores
+> **Complete Full-Stack Application** for extracting comprehensive data from e-commerce websites
 
 [![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com/)
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)

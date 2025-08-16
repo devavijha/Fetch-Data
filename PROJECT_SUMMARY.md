@@ -1,4 +1,4 @@
-# 🏆 **Project Complete: Shopify Insights Fetcher**
+# 🏆 **Project Complete: Fetch Data API**
 
 ## ✅ **Assignment Requirements - 100% Complete**
 
@@ -178,7 +178,7 @@ curl -X POST "http://localhost:8001/api/v1/scrape" \
 ✅ **Portfolio-Ready Demo**  
 ✅ **Interview-Worthy Technical Discussion**  
 
-**Your Shopify Insights Fetcher is ready to impress!** 🚀
+**Your Fetch Data API is ready to impress!** 🚀
 
 ---
 

@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "🚀 Deploying Shopify Insights Fetcher to Heroku"
+echo "🚀 Deploying Fetch Data API to Heroku"
 echo "================================================"
 
 # Check if Heroku CLI is installed
@@ -17,7 +17,7 @@ if ! heroku auth:whoami &> /dev/null; then
 fi
 
 echo "📦 Creating Heroku app..."
-APP_NAME="shopify-insights-$(date +%s)"
+APP_NAME="fetch-data-api-$(date +%s)"
 heroku create $APP_NAME
 
 echo "🗄️ Adding Heroku Postgres database..."

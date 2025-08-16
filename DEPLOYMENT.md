@@ -1,4 +1,4 @@
-# 🚀 Deployment Guide - Shopify Insights Fetcher
+# 🚀 Deployment Guide - Fetch Data API
 
 ## 🎯 **EASIEST Options (5-10 minutes)**
 
@@ -9,7 +9,7 @@
 # 1. Push to GitHub (if not already)
 git init
 git add .
-git commit -m "Shopify Insights Fetcher - Production Ready"
+git commit -m "Fetch Data API - Production Ready"
 git branch -M main
 git remote add origin https://github.com/devavijha/Fetch-Data.git
 git push -u origin main
