@@ -1,0 +1,170 @@
+INFO:     Started server process [68847]
+INFO:     Waiting for application startup.
+INFO:app.main:Starting up Shopify Insights Fetcher Enhanced...
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8001 (Press CTRL+C to quit)
+INFO:     127.0.0.1:64165 - "GET / HTTP/1.1" 200 OK
+INFO:app.api.insights_simple:Received scraping request for: https://memy.co.in/
+INFO:app.services.scraping_service:Starting to scrape store: https://memy.co.in/
+INFO:httpx:HTTP Request: GET https://memy.co.in/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/products.json "HTTP/1.1 200 OK"
+ERROR:app.services.scraping_service:Error extracting product catalog: 'list' object has no attribute 'split'
+INFO:httpx:HTTP Request: GET https://memy.co.in/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/privacy-policy "HTTP/1.1 404 Not Found"
+INFO:httpx:HTTP Request: GET https://memy.co.in/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/contact "HTTP/1.1 200 OK"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/privacy-policy: Client error '404 Not Found' for url 'https://memy.co.in/pages/privacy-policy'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/faq "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/faq: Client error '404 Not Found' for url 'https://memy.co.in/pages/faq'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/about "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/about: Client error '404 Not Found' for url 'https://memy.co.in/pages/about'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/products/blue-cotton-abstract-co-ord-set.json "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/products/navy-blue-blossom-floral-cotton-shirt.json "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/products/ashveil-grey-cotton-coord-set.json "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/products/pink-cotton-botanical-co-ord-set-2.json "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/privacy-policy "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/privacy-policy: Client error '404 Not Found' for url 'https://memy.co.in/pages/privacy-policy'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/faq "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/faq: Client error '404 Not Found' for url 'https://memy.co.in/pages/faq'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/products/black-cotton-botanical-co-ord-set.json "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/about "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/about: Client error '404 Not Found' for url 'https://memy.co.in/pages/about'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/products/paradise-petals-multi-hued-floral-half-sleeve-shirt.json "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/products/azure-floral-cotton-dupatta-set.json "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/products/savanna-glow-cotton-coord-set.json "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/privacy-policy "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/privacy-policy: Client error '404 Not Found' for url 'https://memy.co.in/pages/privacy-policy'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/faq "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/faq: Client error '404 Not Found' for url 'https://memy.co.in/pages/faq'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/products/almondbloom-offwhite-maroon-floral-cotton-flex-coord-set.json "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/about "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/about: Client error '404 Not Found' for url 'https://memy.co.in/pages/about'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/policies/privacy-policy "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/faqs "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/faqs: Client error '404 Not Found' for url 'https://memy.co.in/pages/faqs'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/products/violet-safari-cotton-coord-set.json "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/return-policy "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/return-policy: Client error '404 Not Found' for url 'https://memy.co.in/pages/return-policy'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/about-us "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/faqs "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/faqs: Client error '404 Not Found' for url 'https://memy.co.in/pages/faqs'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/return-policy "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/return-policy: Client error '404 Not Found' for url 'https://memy.co.in/pages/return-policy'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/faqs "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/faqs: Client error '404 Not Found' for url 'https://memy.co.in/pages/faqs'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/return-policy "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/return-policy: Client error '404 Not Found' for url 'https://memy.co.in/pages/return-policy'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/faq "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/faq: Client error '404 Not Found' for url 'https://memy.co.in/faq'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/policies/return-policy "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/policies/return-policy: Client error '404 Not Found' for url 'https://memy.co.in/policies/return-policy'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/faq "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/faq: Client error '404 Not Found' for url 'https://memy.co.in/faq'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/policies/return-policy "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/policies/return-policy: Client error '404 Not Found' for url 'https://memy.co.in/policies/return-policy'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/faq "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/faq: Client error '404 Not Found' for url 'https://memy.co.in/faq'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/policies/return-policy "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/policies/return-policy: Client error '404 Not Found' for url 'https://memy.co.in/policies/return-policy'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/faqs "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/faqs: Client error '404 Not Found' for url 'https://memy.co.in/faqs'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/returns "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/returns: Client error '404 Not Found' for url 'https://memy.co.in/returns'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/faqs "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/faqs: Client error '404 Not Found' for url 'https://memy.co.in/faqs'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/returns "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/returns: Client error '404 Not Found' for url 'https://memy.co.in/returns'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/faqs "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/faqs: Client error '404 Not Found' for url 'https://memy.co.in/faqs'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/returns "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/returns: Client error '404 Not Found' for url 'https://memy.co.in/returns'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/frequently-asked-questions "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/frequently-asked-questions: Client error '404 Not Found' for url 'https://memy.co.in/pages/frequently-asked-questions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/refund-policy "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/refund-policy: Client error '404 Not Found' for url 'https://memy.co.in/pages/refund-policy'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/frequently-asked-questions "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/frequently-asked-questions: Client error '404 Not Found' for url 'https://memy.co.in/pages/frequently-asked-questions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/refund-policy "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/refund-policy: Client error '404 Not Found' for url 'https://memy.co.in/pages/refund-policy'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/frequently-asked-questions "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/frequently-asked-questions: Client error '404 Not Found' for url 'https://memy.co.in/pages/frequently-asked-questions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/refund-policy "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/refund-policy: Client error '404 Not Found' for url 'https://memy.co.in/pages/refund-policy'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/help "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/help: Client error '404 Not Found' for url 'https://memy.co.in/help'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/policies/refund-policy "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/shipping-policy "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/shipping-policy: Client error '404 Not Found' for url 'https://memy.co.in/pages/shipping-policy'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/help "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/help: Client error '404 Not Found' for url 'https://memy.co.in/help'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/shipping-policy "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/shipping-policy: Client error '404 Not Found' for url 'https://memy.co.in/pages/shipping-policy'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/help "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/help: Client error '404 Not Found' for url 'https://memy.co.in/help'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/support "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/support: Client error '404 Not Found' for url 'https://memy.co.in/support'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/shipping-policy "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/shipping-policy: Client error '404 Not Found' for url 'https://memy.co.in/pages/shipping-policy'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/policies/shipping-policy "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/terms-of-service "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/terms-of-service: Client error '404 Not Found' for url 'https://memy.co.in/pages/terms-of-service'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/support "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/support: Client error '404 Not Found' for url 'https://memy.co.in/support'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/terms-of-service "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/terms-of-service: Client error '404 Not Found' for url 'https://memy.co.in/pages/terms-of-service'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/support "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/support: Client error '404 Not Found' for url 'https://memy.co.in/support'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/pages/terms-of-service "HTTP/1.1 404 Not Found"
+ERROR:app.services.scraping_service:Error fetching https://memy.co.in/pages/terms-of-service: Client error '404 Not Found' for url 'https://memy.co.in/pages/terms-of-service'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+INFO:httpx:HTTP Request: GET https://memy.co.in/policies/terms-of-service "HTTP/1.1 200 OK"
+INFO:app.services.scraping_service:Successfully scraped store https://memy.co.in/ with 0 products
+INFO:     127.0.0.1:64179 - "POST /api/v1/scrape HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64329 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64329 - "GET /favicon.ico HTTP/1.1" 404 Not Found
